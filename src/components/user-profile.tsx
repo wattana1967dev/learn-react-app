@@ -1,11 +1,15 @@
 export default function UserProfile() {
 
    const fullname = "Wattana Virunhateerasan."
+   // const phone = <span>081-234-5678</span>;
+
+   const isShowEmail = true;
 
     return (
        <>
         <h2>{ fullname.toUpperCase() }</h2>
-        <p>tukkoo2005@gmail.com</p>
+        { isShowEmail && <p>tukkoo2005@gmail.com</p>}
+        {/* <p>{phone}</p> */}
        </>
     );   
 }
