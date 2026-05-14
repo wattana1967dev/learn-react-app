@@ -1,8 +1,11 @@
 export default function UserProfile() {
+
+   const fullname = "Wattana Virunhateerasan."
+
     return (
-       <div>
-           <h2>Wattana Virunhateerasan.</h2>
-            <p>watku_1967@hotmail.com</p>
-        </div>
+       <>
+        <h2>{ fullname.toUpperCase() }</h2>
+        <p>tukkoo2005@gmail.com</p>
+       </>
     );   
 }
