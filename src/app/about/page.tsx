@@ -6,6 +6,9 @@ export default function About() {
             <h1>About Page</h1>
             <UserProfile />
             <p>This is the about page of our application.</p>
+            <div>
+                <p>About Footer</p>
+            </div>
         </div>
     );
 }

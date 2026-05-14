@@ -26,6 +26,10 @@ export default function Product() {
                     </div>
                 ))
             }
+            <hr />
+            <div>
+                <p>Product Footer</p>
+            </div>
         </div>
     );
 }
