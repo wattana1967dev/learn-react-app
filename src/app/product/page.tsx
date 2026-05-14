@@ -1,3 +1,4 @@
+'use client';
 export default function Product() {
 
     // define variables products display list of products, prices
@@ -13,9 +14,15 @@ export default function Product() {
             <hr />
             {
                 products.map((product) => (
-                    <div>
+                    <div key={product.id}>
                         <h2>{product.name} - {product.id}</h2>
                         <p>ราคา: {product.price} บาท</p>
+                         <button onClick={
+                            () => {
+                                alert(`คุณได้เลือกซื้อ ${product.name}`);
+                            }
+                        }>ซื้อสินค้า</button>
+                        <hr />
                     </div>
                 ))
             }
