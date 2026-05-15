@@ -12,7 +12,7 @@ export default function Product() {
 
     return (
         <div>
-            <ProductList products={products}/>
+            <ProductList products={products}/> 
             <hr />
             <AppFooter title="Product" />
         </div>

@@ -1,11 +1,13 @@
 'use client';
 
+// type product หนึ่งสินค้า
 type Product = {
-    id: number;
-    name: string;
-    price: number;
+    id: number; 
+    name: string; 
+    price: number; 
 } 
 
+// type ProductListProp เป็น Array หลายสินค้า
 type ProductListProp = {
     products:Product[]
 }
@@ -13,7 +15,7 @@ type ProductListProp = {
 export default function ProductList({products}: ProductListProp ) {
     return (
         <>
-            <h1>สินค้าทั้งหมด {products.length} รายการ</h1>
+            <h1 style={ { color: 'green', fontSize: "1.5rem" }}>สินค้าทั้งหมด {products.length} รายการ</h1>
             <hr />
             {
                 products.map((product) => (
