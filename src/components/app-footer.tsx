@@ -3,7 +3,7 @@ type Props = {
     isShowDate?: boolean // isShowDate? optional prop, default to false
 };
 
-export default function AppFooter({title, isShowDate }: Props) {
+export default function AppFooter({title, isShowDate = false }: Props) {
     return (
         <div>
             <p>{title} Footer</p>
