@@ -10,7 +10,7 @@ export default function About() {
             <UserProfile />
             <p>This is the about page of our application.</p>
             <hr />
-            <AppFooter title="About" />
+            <AppFooter title="About" isShowDate={true} />
         </div>
     );
 }
