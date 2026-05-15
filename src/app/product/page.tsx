@@ -1,4 +1,7 @@
 'use client';
+
+import AppFooter from "@/components/app-footer";
+
 export default function Product() {
 
     // define variables products display list of products, prices
@@ -27,9 +30,7 @@ export default function Product() {
                 ))
             }
             <hr />
-            <div>
-                <p>Product Footer</p>
-            </div>
+            <AppFooter title="Product" />
         </div>
     );
 }

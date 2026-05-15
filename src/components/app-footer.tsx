@@ -5,7 +5,7 @@ type Props = {
 export default function AppFooter({title}: Props) {
     return (
         <div>
-            <p>App Footer</p>
+            <p>{title} Footer</p>
         </div>
     );
 }

@@ -1,4 +1,7 @@
+'use client';
+
 import UserProfile from "@/components/user-profile"
+import AppFooter from "@/components/app-footer";
 
 export default function About() {
     return (
@@ -6,9 +9,8 @@ export default function About() {
             <h1>About Page</h1>
             <UserProfile />
             <p>This is the about page of our application.</p>
-            <div>
-                <p>About Footer</p>
-            </div>
+            <hr />
+            <AppFooter title="About" />
         </div>
     );
 }
