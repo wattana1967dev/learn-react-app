@@ -1,5 +1,3 @@
-'use client';
-
 import UserProfile from "@/components/user-profile"
 import AppFooter from "@/components/app-footer";
 
