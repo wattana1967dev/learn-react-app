@@ -34,3 +34,47 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# HW10-11 Next.js Menu + TanStack Query
+
+## Pages
+
+1. `/food-list` - Single Component version
+2. `/menu` - Refactored version using Props + useState + sub-components
+3. `/category` - Fetch category data from CodingThailand API using TanStack Query
+
+## Main Files
+
+- `src/app/food-list/page.tsx`
+- `src/app/menu/page.tsx`
+- `src/components/food-list.tsx`
+- `src/app/category/page.tsx`
+- `src/components/app-query-provider.tsx`
+- `src/app/layout.tsx`
+
+## Commands
+
+```bash
+npm install
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:4000/food-list
+http://localhost:4000/menu
+http://localhost:4000/category
+```
+
+## Git Submission
+
+```bash
+git add .
+git commit -m "feat: add menu pages and category api with tanstack query"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git push -u origin main
+```
+
+Submit the GitHub repository URL to the instructor.
